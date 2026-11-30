@@ -51,7 +51,6 @@ app.*.map.json
 .dockerrun
 
 android/app/proguard-rules.prop
-CLAUDE.md
 
 # Linux Packaging
 linux/packaging/AppDir/
